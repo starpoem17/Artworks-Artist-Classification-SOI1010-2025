@@ -1,0 +1,7 @@
+name: byol
+projection_dim: 128
+queue_size: 4096
+moco_m: 0.999
+temperature: 0.2
+ema_momentum: 0.996
+

@@ -1,0 +1,7 @@
+train_dir: data/train_sample
+pretrain_dir: data/train_sample
+test_dir: data/test_sample
+train_csv: data/train_sample.csv
+test_csv: data/test_sample.csv
+num_classes: 50
+

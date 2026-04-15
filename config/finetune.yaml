@@ -1,0 +1,14 @@
+defaults:
+  - data: default
+  - model: convnext_v2_femto
+  - loss: focal_cosine
+  - train: finetune_512
+  - infer: single_512
+  - wandb: default
+  - experiment: best_finetune
+  - _self_
+
+paths:
+  encoder_checkpoint: encoders/raw_to_384/MoCo/encoder_2000e.pth
+  checkpoint_dir: models/raw_to_384/MoCo
+

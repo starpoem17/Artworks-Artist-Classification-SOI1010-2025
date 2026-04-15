@@ -1,0 +1,12 @@
+split,id,artist,source_relpath
+train,isp,Edvard Munch,legacy/train/train/isp.jpg
+train,lsh,Pablo Picasso,legacy/train/train/lsh.jpg
+train,stu,Edgar Degas,legacy/train/train/stu.jpg
+train,byd,Vincent van Gogh,legacy/train/train/byd.jpg
+train,pyx,Peter Paul Rubens,legacy/train/train/pyx.jpg
+test,ppx,,legacy/test/test/ppx.jpg
+test,oum,,legacy/test/test/oum.jpg
+test,twc,,legacy/test/test/twc.jpg
+test,vjp,,legacy/test/test/vjp.jpg
+test,xol,,legacy/test/test/xol.jpg
+

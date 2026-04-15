@@ -1,0 +1,7 @@
+train_dir: legacy/train/train
+pretrain_dir: legacy/train/pretrain_raw
+test_dir: legacy/test/test
+train_csv: legacy/train.csv
+test_csv: legacy/test.csv
+num_classes: 50
+

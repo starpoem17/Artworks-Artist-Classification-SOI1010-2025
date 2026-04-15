@@ -1,0 +1,25 @@
+# @package _global_
+
+experiment:
+  name: byol_baseline
+
+ssl:
+  name: byol
+  projection_dim: 128
+  ema_momentum: 0.996
+model:
+  drop_path_prob: 0.1
+train:
+  image_size: 224
+  batch_size: 128
+  epochs: 1000
+  warmup_epochs: 100
+  learning_rate: 0.00015
+  weight_decay: 0.0001
+  num_workers: 8
+  grad_accum_steps: 1
+  checkpoints: [50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000]
+wandb:
+  name: BYOL 224 baseline
+paths:
+  checkpoint_dir: encoders/raw_to_224/BYOL

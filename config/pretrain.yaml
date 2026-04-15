@@ -1,0 +1,12 @@
+defaults:
+  - data: default
+  - model: convnext_v2_femto
+  - ssl: moco_v2
+  - train: pretrain_384
+  - wandb: default
+  - experiment: best_pretrain
+  - _self_
+
+paths:
+  checkpoint_dir: encoders/raw_to_384/MoCo
+

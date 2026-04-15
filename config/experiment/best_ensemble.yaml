@@ -1,0 +1,30 @@
+# @package _global_
+
+experiment:
+  name: best_ensemble
+  operation: ensemble
+
+infer:
+  image_size: 512
+  multicrop_tta: true
+  num_crops: 5
+  batch_size: 8
+  num_workers: 4
+ensemble:
+  model_checkpoint: models/raw_to_224/MoCo2_2000e/model_170e_20251122_145956.pth
+  image_size: 384
+  multicrop_tta: true
+  num_crops: 5
+  batch_size: 8
+  num_workers: 4
+  secondary_model:
+    pretrained: true
+    num_classes: 50
+    depths: [2, 2, 6, 2]
+    dims: [48, 96, 192, 384]
+    drop_path_prob: 0.0
+wandb:
+  name: last_dance_ensemble
+paths:
+  model_checkpoint: models/raw_to_384/MoCo/model_180e_20251125_113810.pth
+  submission_path: submissions/last_dance_ensemble.csv

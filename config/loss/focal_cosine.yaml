@@ -1,0 +1,5 @@
+name: focal_cosine
+beta: 0.9999
+label_smoothing: 0.1
+gamma: 2.0
+

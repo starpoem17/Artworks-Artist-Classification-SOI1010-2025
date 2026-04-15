@@ -1,0 +1,5 @@
+name: cross_entropy
+beta: 0.999
+label_smoothing: 0.1
+gamma: 2.0
+

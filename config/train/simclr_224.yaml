@@ -1,0 +1,10 @@
+image_size: 224
+batch_size: 128
+epochs: 2000
+warmup_epochs: 150
+learning_rate: 0.0002
+weight_decay: 0.0001
+num_workers: 8
+grad_accum_steps: 1
+checkpoints: [500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1250, 1300, 1350, 1400, 1450, 1500, 1550, 1600, 1650, 1700, 1750, 1800, 1850, 1900, 1950, 2000]
+

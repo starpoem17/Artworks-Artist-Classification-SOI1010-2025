@@ -1,0 +1,41 @@
+# @package _global_
+
+experiment:
+  name: scratch_baseline
+  operation: final_train
+
+model:
+  pretrained: false
+  drop_path_prob: 0.3
+  dims: [40, 80, 160, 320]
+loss:
+  name: cross_entropy
+  beta: 0.999
+  label_smoothing: 0.1
+train:
+  image_size: 224
+  epochs: 100
+  warmup_epochs: 20
+  linear_warmup_start_factor: 0.001
+  cosine_min_lr: 0.000001
+  learning_rate: 0.00018
+  weight_decay: 0.00037
+  rotation: 5
+  scale: [0.8, 1.0]
+  ratio: [0.8, 1.2]
+  brightness: 0.2
+  contrast: 0.1
+  saturation: 0.2
+  hue: 0.02
+  random_apply_prob: 0.8
+  grayscale_prob: 0.0
+  cutmix_prob: 0.2
+  cutmix_alpha: 0.5
+  batch_size: 64
+  num_workers: 8
+  seed: 0
+  checkpoints: [50, 75, 100]
+wandb:
+  name: femto_scratch_raw
+paths:
+  checkpoint_dir: models/scratch

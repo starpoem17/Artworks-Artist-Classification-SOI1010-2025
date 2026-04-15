@@ -1,0 +1,7 @@
+name: convnext_v2_pico
+pretrained: true
+num_classes: 50
+depths: [2, 2, 6, 2]
+dims: [96, 192, 384, 768]
+drop_path_prob: 0.0
+

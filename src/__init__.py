@@ -1,0 +1,2 @@
+"""Artworks artist classification package."""
+

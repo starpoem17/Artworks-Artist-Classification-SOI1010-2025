@@ -1,0 +1,15 @@
+# @package _global_
+
+experiment:
+  name: best_predict
+  operation: single
+
+infer:
+  image_size: 512
+  multicrop_tta: true
+  num_crops: 5
+wandb:
+  name: 512 MoCo2 femto predict
+paths:
+  model_checkpoint: models/raw_to_384/MoCo/model_180e_20251125_113810.pth
+  submission_path: submissions/MoCo2_384_512/model_180e.csv

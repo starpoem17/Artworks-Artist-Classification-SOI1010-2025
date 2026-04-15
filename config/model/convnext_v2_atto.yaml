@@ -1,0 +1,7 @@
+name: convnext_v2_atto
+pretrained: false
+num_classes: 50
+depths: [2, 2, 6, 2]
+dims: [40, 80, 160, 320]
+drop_path_prob: 0.0
+

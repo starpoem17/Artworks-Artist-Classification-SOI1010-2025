@@ -1,0 +1,27 @@
+image_size: 224
+epochs: 100
+warmup_epochs: 20
+linear_warmup_start_factor: 0.001
+cosine_min_lr: 0.000001
+learning_rate: 0.00018
+backbone_lr_ratio: 0.01
+weight_decay: 0.00037
+rotation: 5
+scale: [0.8, 1.0]
+ratio: [0.8, 1.2]
+brightness: 0.2
+contrast: 0.1
+saturation: 0.2
+hue: 0.02
+random_apply_prob: 0.8
+grayscale_prob: 0.0
+cutmix_prob: 0.2
+cutmix_alpha: 0.5
+batch_size: 64
+num_workers: 8
+seed: 0
+k: 5
+patience: 20
+aug_profile: weak
+checkpoints: [50, 75, 100]
+
